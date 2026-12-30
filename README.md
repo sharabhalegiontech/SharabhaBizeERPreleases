@@ -12,12 +12,12 @@ Android APK + installable web app (PWA). Works offline — bills are saved on th
 
 | What | Link |
 |---|---|
-| Latest Android APK | [`sharabha-biz-erp.apk`](../../releases/latest/download/sharabha-biz-erp.apk) |
+| Latest Android APK | [`SharabhaBizERP-release.apk`](../../releases/latest/download/SharabhaBizERP-release.apk) |
 | All releases / version history | [Releases](../../releases) |
 
 The link above **always points to the newest version** — bookmark it, it never changes.
 
-Current version: **1.3.0** · minimum supported: 1.0.0 · Android 7.0+ (updated Android System WebView recommended)
+Current version: **1.3.0** · minimum supported: 1.0.0 · Android 5.1+ (minSdk 22, targetSdk 34) · Android 8.0+ recommended with an up-to-date Android System WebView
 
 ---
 
@@ -104,9 +104,9 @@ Privacy policy: see the `/privacy` page inside the app.
 
 | | |
 |---|---|
-| Android | 7.0 and above, with a current Android System WebView |
+| Android | 5.1 and above (minSdk 22); 8.0+ recommended with a current Android System WebView |
 | Network | Needed for first login and for syncing; billing works offline afterwards |
-| Storage | Under 20 MB |
+| Storage | About 6 MB download, under 20 MB installed |
 | Display | Designed for 360–430 px phones and desktop browsers |
 
 ---
@@ -118,7 +118,7 @@ Each release lists:
 2. What is fixed / added (in plain language)
 3. Any **one-time action** the shop must take (for example "uninstall once before installing this build")
 
-APK file name is always **`sharabha-biz-erp.apk`** so the permanent download link keeps working.
+APK file name is always **`SharabhaBizERP-release.apk`** so the permanent `releases/latest/download/...` link keeps working.
 
 ---
 
